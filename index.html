@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="azure" data-mode="light" data-glass="on">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Masrofi · مصروفي</title>
+  <meta name="description" content="Masrofi — a bilingual personal finance app: transactions, budgets, goals, bills, currency rates and nearby ATMs.">
+  <meta name="theme-color" content="#4B8DF8">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/emblem.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link id="bsCss" rel="stylesheet" href="css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="boot" id="boot"><img src="assets/emblem.svg" alt="Masrofi"></div>
+
+  <div id="login" class="lg-wrap" hidden></div>
+
+  <div id="app" hidden>
+    <aside class="rail glass" id="rail" aria-label="Main navigation"></aside>
+    <div class="shell">
+      <header class="top glass" id="top"></header>
+      <main id="view" tabindex="-1"></main>
+    </div>
+    <aside class="tp glass" id="tp" aria-label="My tasks"></aside>
+    <nav class="bnav glass" id="bnav" aria-label="Bottom navigation"></nav>
+    <button class="fab btn btn-primary" id="fab" type="button" aria-label="Add transaction"><i class="fa-solid fa-plus"></i></button>
+  </div>
+
+  <div class="cmdk" id="cmdk" role="dialog" aria-modal="true"><div class="bx glass"><input id="cmdq" class="form-control mb-2" autocomplete="off"><div id="cmdl"></div></div></div>
+  <div class="modal fade" id="mdl" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered modal-dialog-scrollable"><div class="modal-content" id="mdlc"></div></div></div>
+  <div class="offcanvas offcanvas-bottom" id="more" style="height:auto;border-radius:24px 24px 0 0;background:var(--card2);color:var(--ink)"><div class="offcanvas-body" id="morel"></div></div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.10.7/dist/sweetalert2.all.min.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/pages-money.js"></script>
+  <script src="js/pages-more.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/extras.js"></script>
+  <script src="js/wallets.js"></script>
+  <script src="js/mapx.js"></script>
+  <script src="js/a11y.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
