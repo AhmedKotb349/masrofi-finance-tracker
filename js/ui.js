@@ -98,3 +98,6 @@ PAGES.map.a = function () {
   $('#map').insertAdjacentHTML('afterend', `<small class="d-block mt-1">${TT('لو الموقع غير دقيق: اضغط يمين (أو ضغطة طويلة) على مكانك في الخريطة.', 'Location wrong? Right-click (or long-press) your spot on the map.')}</small>`);
 };
 
+
+/* قائمة "المزيد" في الموبايل: Bootstrap يمنع التنقل في الروابط اللي عليها data-bs-dismiss، فننقل يدوياً */
+document.addEventListener('click', e => { const a = e.target.closest('#morel a[href^="#/"]'); if (a) { e.preventDefault(); location.hash = a.getAttribute('href'); } });
