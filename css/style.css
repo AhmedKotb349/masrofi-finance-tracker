@@ -212,3 +212,5 @@ html[data-mode=dark] :has(>#cvR){background:#243558!important}html[data-mode=dar
 html[data-mode=dark] .sg{background:#1E2942!important}
 .sg-i{display:flex;gap:10px;align-items:center;width:100%;text-align:start;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 14px;color:var(--ink)}
 .sg-i small{display:block;color:var(--mute);font-size:.75rem}.sg-i.on,.sg-i:hover{background:var(--pl)}html[data-mode=dark] .sg-i.on,html[data-mode=dark] .sg-i:hover{background:#2A3A5C}
+@media(max-width:991px){html body.tp-dock .shell,html[dir=rtl] body.tp-dock .shell,html[dir=ltr] body.tp-dock .shell{padding-inline-end:10px!important;padding-inline-start:10px!important}}
+@media(max-width:991px){#view .st1>[class*=col]{height:auto!important;display:block}#view .st1 .card-g{height:auto!important;min-height:0!important;margin-bottom:12px!important}}
